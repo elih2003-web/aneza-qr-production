@@ -1,11 +1,11 @@
 {
-  "name": "ANEZA QR Production",
-  "short_name": "ANEZA QR",
+  "name": "HAIDAR QR Produksi",
+  "short_name": "HAIDAR QR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#eef2f3",
-  "theme_color": "#142b36",
+  "background_color": "#edf1f4",
+  "theme_color": "#121b25",
   "icons": [
     {
       "src": "icon-192.png",
